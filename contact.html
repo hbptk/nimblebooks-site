@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Nimble Books</title>
+<meta name="description" content="Tell Nimble Books about your business and get a written, fixed-fee bookkeeping proposal.">
+<link rel="canonical" href="https://nimblebooks.in/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact | Nimble Books">
+<meta property="og:description" content="Tell Nimble Books about your business and get a written, fixed-fee bookkeeping proposal.">
+<meta property="og:url" content="https://nimblebooks.in/contact.html">
+<meta name="theme-color" content="#0A1426">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="wm" href="index.html"><span class="mono" aria-hidden="true">N</span>Nimble Books</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="fees.html">Fees</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a class="btn" href="contact.html">Request a proposal</a>
+  </div>
+</header>
+<main id="main">
+<section class="split">
+  <div class="side">
+    <h1>Request a proposal</h1>
+    <p class="lede">Tell us a little about the business and what is taking your time.</p>
+    <h2>What happens next</h2>
+    <ol class="next">
+      <li>We reply and agree a time to talk, in your afternoon.</li>
+      <li>You give us read-only access to Xero, so we can see the size of the work.</li>
+      <li>A written proposal with one fixed fee follows within two working days.</li>
+    </ol>
+    <h2>Useful to have ready</h2>
+    <ul class="next">
+      <li>Roughly how many transactions you have a month</li>
+      <li>How many people you pay</li>
+      <li>When the books were last up to date</li>
+    </ul>
+    <div class="direct">
+        <p data-contact="email" hidden><strong>Email</strong> <a></a></p>
+        <p data-contact="phone" hidden><strong>Phone</strong> <a></a></p>
+        <p class="small" id="closedNote">Enquiries are not open yet. Our contact details will appear here when they are.</p>
+      </div>
+  </div>
+  <div class="sheet">
+    <form id="quoteForm">
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="f-biz">Business name</label><input id="f-biz" type="text" autocomplete="organization" required></div>
+      <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="f-type">What do you do?</label>
+        <select id="f-type">
+          <option>Building or construction</option><option>Trades</option><option>Property management</option><option>Transport or fleet</option><option>Hospitality</option><option>Rentals or hire</option><option>Accounting practice</option><option>Something else</option>
+        </select></div>
+      <div class="field"><label for="f-msg">How can we help?</label><textarea id="f-msg" placeholder="Roughly how many transactions a month, what software you use, and how far behind you are."></textarea></div>
+      <button class="submit" type="submit">Prepare my email</button>
+      <p class="small">This writes an email in your own email app for you to send. Nothing is stored on this site.</p>
+      <div id="result" hidden aria-live="polite">
+        <p class="small" id="resultNote"></p>
+        <pre id="resultText"></pre>
+        <button class="submit" type="button" id="copyBtn">Copy the message</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Nimble Books. Bookkeeping for New Zealand small business, from Indore, India.</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="fees.html">Fees</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <details><summary>Privacy</summary><p>This site sets no cookies and has no tracking. The contact form writes an email on your own device, and we receive only what you choose to send. We use those details to reply to you and prepare a proposal. You can ask to see, correct or delete them by replying to any email from us. Fonts load from Google, which receives your IP address when a page opens. GitHub hosts the site and may log visits for security.</p></details>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
