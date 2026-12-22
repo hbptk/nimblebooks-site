@@ -38,7 +38,7 @@ header{top:-68px}
 header nav{grid-column:1/-1;grid-row:2;gap:3px}
 header nav a{flex:1 1 auto;padding:11px 4px;text-align:center;font-size:.95rem}
 }
-@media(max-width:480px){.mono{display:none}.wm{font-size:1.45rem}.bar>.btn{padding:11px 12px;font-size:.86rem}header nav a{font-size:.88rem}}
+@media(max-width:480px){.mono{display:none}.wm{font-size:1.45rem}.bar>.btn{padding:11px 12px;font-size:.86rem}header nav{gap:2px}header nav a{font-size:.84rem;padding:11px 1px}}
 
 /* Home: one screen and four ways in */
 .hero{background:radial-gradient(900px 520px at 82% 8%,#1B3264 0%,rgba(27,50,100,0) 62%),radial-gradient(700px 500px at 0% 100%,#122447 0%,rgba(18,36,71,0) 60%),var(--bg)}
@@ -140,3 +140,38 @@ footer{padding:34px 0;font-size:.92rem;color:var(--soft);border-top:1px solid va
 footer p{margin:0;max-width:80ch}
 footer nav{display:flex;flex-wrap:wrap;gap:0 24px;margin:12px 0 4px}footer nav a{padding:8px 0;color:var(--text)}
 footer summary{cursor:pointer;padding:8px 0;width:max-content;color:var(--text)}
+
+/* Trade pages */
+.also{margin:26px 0 0;color:var(--soft)}
+.also a,.trades dt a,.more a,.qa a,.what a{color:var(--gold-l);text-underline-offset:4px}
+.paper .qa a,.paper .more a,.paper .what a{color:var(--bronze)}
+.what{border-left:2px solid var(--bronze);padding:2px 0 2px 18px;margin-top:16px!important}
+.what b{color:var(--bronze);font-weight:600}
+.short h1{max-width:15em}.short{padding-bottom:clamp(40px,5vw,64px)}
+.jobs{width:100%;border-collapse:collapse;margin-top:clamp(20px,3vw,36px)}
+.jobs th{font:600 1rem/1.4 var(--sans);text-align:left;color:var(--bronze);padding:0 24px 12px 0}
+.jobs td{border-top:1px solid var(--rule2);padding:18px 24px 18px 0;vertical-align:top;color:var(--ink2);width:36%}
+.jobs td:first-child{font:600 1.35rem/1.25 var(--serif);color:var(--navy);width:28%}
+@media(max-width:760px){.jobs thead{position:absolute;left:-9999px}.jobs tr{display:block;border-top:1px solid var(--rule2);padding:18px 0}.jobs td,.jobs td:first-child{display:block;width:auto;border:0;padding:0 0 8px}.jobs td[data-l]::before{content:attr(data-l);display:block;font-weight:600;font-size:.88rem;color:var(--bronze)}}
+.versus{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,36px);margin:30px 0 22px}
+.versus .big{font:500 clamp(2.6rem,6vw,3.8rem)/1 var(--serif);font-variant-numeric:lining-nums;color:var(--gold-l);margin:0 0 14px}
+.versus h3{margin-bottom:12px}.versus p{color:var(--soft)}.versus .stmt p:last-child{margin:0}
+@media(max-width:700px){.versus{grid-template-columns:minmax(0,1fr)}}
+
+/* Blog */
+.posts{list-style:none;margin:clamp(20px,3vw,36px) 0 0;padding:0;border-bottom:1px solid var(--rule2)}
+.posts li{display:grid;grid-template-columns:minmax(0,.35fr) minmax(0,1fr);gap:6px clamp(20px,4vw,56px);border-top:1px solid var(--rule2);padding:26px 0}
+.posts .meta,.post .meta{color:var(--bronze);font-weight:500;font-size:.95rem;margin:0}
+.posts h2{font-size:clamp(1.6rem,2.6vw,2.1rem);font-weight:600;margin:0 0 .5rem}.posts h2 a{text-underline-offset:6px;text-decoration-thickness:1px}
+.posts li p{margin:0;max-width:62ch}
+@media(max-width:700px){.posts li{grid-template-columns:minmax(0,1fr)}}
+.post .wrap>*{max-width:42rem;margin-inline:auto}
+.post h1{font-size:clamp(2.3rem,5vw,3.6rem);margin-top:.5rem}
+.post h1,.post h2,.posts h2{font-variant-numeric:lining-nums}
+.post h2{font-size:clamp(1.6rem,2.6vw,2rem);font-weight:600;margin:2.4rem auto .7rem}
+.post p,.post li{color:var(--navy);font-size:1.06rem}.post .meta{color:var(--bronze)}
+.post ul,.post ol{padding-left:1.2em;margin-top:0;margin-bottom:1rem}.post li{margin-bottom:.45rem;padding-left:.2em}
+.post a{color:var(--bronze);text-underline-offset:4px;overflow-wrap:break-word}
+.post .note{border-top:1px solid var(--rule2);margin-top:2.4rem;padding-top:1.2rem}.post .note p,.post .note li{font-size:.95rem;color:var(--ink2)}
+.post .note h2{font-size:1.4rem;margin-top:0}
+.doors.two{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:520px){.doors.two{grid-template-columns:minmax(0,1fr)}}
