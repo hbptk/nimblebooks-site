@@ -1,7 +1,7 @@
-// Contact details. Leave a value empty and the site hides it.
-// Fill in the email only after the mailbox exists and a test message has arrived.
+// Contact details for the form. The email also stands in contact.html and in every footer.
+// Leave the phone empty and the site hides it.
 const CONTACT = {
-  email: "",
+  email: "hello@nimblebooks.in",
   phone: ""
 };
 
@@ -11,26 +11,27 @@ const CONTACT = {
   // Runs only on the contact page
   if (byId("quoteForm")) {
     // Contact details
-    for (const kind of ["email", "phone"]) {
+    for (const kind of ["phone"]) {
       const value = CONTACT[kind];
       if (!value) continue;
       const line = document.querySelector(`[data-contact="${kind}"]`);
       const link = line.querySelector("a");
       link.textContent = value;
-      link.href = kind === "email" ? `mailto:${value}` : `tel:${value.replace(/[^+\d]/g, "")}`;
+      link.href = `tel:${value.replace(/[^+\d]/g, "")}`;
       line.hidden = false;
     }
-    byId("closedNote").hidden = Boolean(CONTACT.email || CONTACT.phone);
 
     // Enquiry form: writes an email on the visitor's own device
     const val = (id) => byId(id).value.trim();
     byId("quoteForm").addEventListener("submit", (e) => {
       e.preventDefault();
-      const subject = `Proposal request: ${val("f-biz")}`;
+      const subject = `Call request: ${val("f-biz")}`;
       const body = [
         `Name: ${val("f-name")}`,
         `Business: ${val("f-biz")}`,
         `Email: ${val("f-email")}`,
+        `Phone: ${val("f-phone")}`,
+        `Call: ${val("f-day")}, ${val("f-time")} New Zealand time`,
         `Work: ${val("f-type")}`,
         "",
         val("f-msg")
@@ -49,6 +50,19 @@ const CONTACT = {
       try { await navigator.clipboard.writeText(byId("resultText").textContent); btn.textContent = "Copied"; }
       catch { btn.textContent = "Select the text above to copy it"; }
       setTimeout(() => { btn.textContent = "Copy the message"; }, 2500);
+    });
+  }
+}
+
+// The Industries tab closes on a click elsewhere, on a choice, or with Escape
+{
+  const tab = document.querySelector("header .tab");
+  if (tab) {
+    document.addEventListener("click", (e) => {
+      if (!tab.contains(e.target) || e.target.closest("a")) tab.open = false;
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && tab.open) { tab.open = false; tab.querySelector("summary").focus(); }
     });
   }
 }
